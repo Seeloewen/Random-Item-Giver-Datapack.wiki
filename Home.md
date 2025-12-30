@@ -1,0 +1,2 @@
+# Random Item Giver Datapack - Wiki
+Welcome to the Random Item Giver wiki! This site is still in progress and will eventually feature answers to frequently asked questions and a few guides, for example for adding items. Check back later for more ;)
